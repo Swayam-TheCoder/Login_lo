@@ -15,7 +15,7 @@ export default function Dashboard() {
       <Sidebar collapsed={collapsed} setCollapsed={setCollapsed}/>
 
       {/* Main */}
-      <main className={`flex-1 transition-all duration-300 ${collapsed ? "ml-20" : "ml-64"} p-6`}>
+      <main className={`flex-1 transition-all duration-300 ${collapsed ? "ml-20" : "ml-64"}  p-6`}>
         {/* Header */}
         <h1 className="text-3xl font-bold text-gray-800 dark:text-white">Welcome back 👋</h1>
         <div className="flex justify-between items-center float-end">
