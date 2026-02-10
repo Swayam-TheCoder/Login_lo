@@ -8,7 +8,7 @@ export default function DarkToggle() {
       onClick={() => setDark(!dark)}
       className="px-4 py-2 rounded-xl bg-gray-200 dark:bg-gray-800 text-sm font-semibold"
     >
-      {dark ? "☀️ Light Mode" : "🌙 Dark Mode"}
+      {dark ? "☀️ Light" : "🌙 Dark"} 
     </button>
   );
 }

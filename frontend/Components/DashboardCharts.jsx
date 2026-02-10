@@ -38,7 +38,7 @@ export default function DashboardCharts() {
     <div className="grid grid-cols-1 lg:grid-cols-3 gap-6 mt-10">
       
       {/* Line Chart */}
-      <div className="bg-white p-6 rounded-2xl shadow">
+      <div className="bg-white text-gray-800 p-6 rounded-2xl shadow">
         <h3 className="font-semibold mb-4">User Growth</h3>
         <ResponsiveContainer width="100%" height={250}>
           <LineChart data={lineData}>
@@ -56,7 +56,7 @@ export default function DashboardCharts() {
       </div>
 
       {/* Bar Chart */}
-      <div className="bg-white p-6 rounded-2xl shadow">
+      <div className="bg-white text-gray-800 p-6 rounded-2xl shadow">
         <h3 className="font-semibold mb-4">Revenue</h3>
         <ResponsiveContainer width="100%" height={250}>
           <BarChart data={barData}>
@@ -69,7 +69,7 @@ export default function DashboardCharts() {
       </div>
 
       {/* Pie Chart */}
-      <div className="bg-white p-6 rounded-2xl shadow">
+      <div className="bg-white text-gray-800 p-6 rounded-2xl shadow">
         <h3 className="font-semibold mb-4">User Status</h3>
         <ResponsiveContainer width="100%" height={250}>
           <PieChart>

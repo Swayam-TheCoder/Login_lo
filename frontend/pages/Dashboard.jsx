@@ -3,24 +3,29 @@ import StatCard from "../Components/StatCard";
 import Activity from "../Components/Activity";
 import DashboardCharts from "../Components/DashboardCharts";
 import DarkToggle from "../Components/DarkToggle";
+import { useState } from "react";
 
 export default function Dashboard() {
+
+  const [collapsed, setCollapsed] = useState(false);
+
   return (
-    <div className="min-h-screen bg-gray-100 dark:bg-gray-900 text-gray-900 dark:text-gray-100">
-      <Sidebar />
+
+    <div className="flex min-h-screen bg-gray-100 dark:bg-gray-900 text-gray-900 dark:text-gray-100">
+      <Sidebar collapsed={collapsed} setCollapsed={setCollapsed}/>
 
       {/* Main */}
-      <div className="ml-64 flex-1 p-8">
+      <main className={`flex-1 transition-all duration-300 ${collapsed ? "ml-20" : "ml-64"} p-6`}>
         {/* Header */}
-        <h1 className="text-3xl font-bold text-gray-800">Welcome back 👋</h1>
+        <h1 className="text-3xl font-bold text-gray-800 dark:text-white">Welcome back 👋</h1>
         <div className="flex justify-between items-center float-end">
           <DarkToggle />
         </div>
-        <p className="text-gray-500 mt-1">Here’s what’s happening today</p>
+        <p className="text-gray-500 mt-1">Here's what's happening today</p>
         
 
         {/* Stats */}
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mt-8">
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mt-8 ">
           <StatCard
             title="Total Users"
             value="1,248"
@@ -50,7 +55,7 @@ export default function Dashboard() {
             <Activity text="User logged in" time="30 min ago" />
           </div>
         </div>
-      </div>
+      </main>
     </div>
   );
 }
