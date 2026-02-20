@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { loginUser } from "../src/services/api";
-import { useNavigate } from "react-router-dom";
+import { Link, useNavigate } from "react-router-dom";
 
 export default function Login() {
   const [formData, setFormData] = useState({
@@ -72,9 +72,9 @@ export default function Login() {
           </button>
           <p className="text-center mt-4">
             Don’t have an account?{" "}
-            <a href="/signup" className="text-indigo-600 underline">
+            <Link to="/signup" className="text-indigo-600 underline">
               Sign up
-            </a>
+            </Link>
           </p>
         </form>
       </div>

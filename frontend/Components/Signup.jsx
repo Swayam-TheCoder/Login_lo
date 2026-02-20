@@ -1,5 +1,6 @@
 import { useState } from "react";
 import { registerUser } from "../src/services/api";
+import { Link } from "react-router-dom";
 
 export default function Signup() {
   const [formData, setFormData] = useState({
@@ -69,9 +70,9 @@ export default function Signup() {
           </button>
           <p className="text-center mt-4">
             Already have an account?{" "}
-            <a href="/" className="text-indigo-600 underline">
+            <Link to="/" className="text-indigo-600 underline">
               Login
-            </a>
+            </Link>
           </p>
         </form>
       </div>
